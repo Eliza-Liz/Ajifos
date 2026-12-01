@@ -203,7 +203,7 @@ section{
     background-color: #f7e6c4;
     border: #12312b 3px solid;
     border-radius: 20px;
-    width: 900px;
+    width: 950px;
     height: 1000px;
     line-height: 50px;
     margin-left: 260px;
@@ -247,7 +247,7 @@ section a{
 section h2::after{
     content: "";
     display: block;
-    width: 820px;
+    width: 850px;
     height: 6px;
     background-color: orange;
     margin-top: 10x;
@@ -337,7 +337,7 @@ button{
     }
 
     section{
-        width: 380px;
+        width: 360px;
         height: 1000px;
         box-sizing: border-box;
         margin-left: 10px;
