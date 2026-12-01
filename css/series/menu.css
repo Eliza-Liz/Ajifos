@@ -20,7 +20,7 @@
 }
 
 body{
-    background-color: #d7ffd4;
+    background-color: #DDFFB0;
     color: #12312b;
 }
 
@@ -121,7 +121,7 @@ a{
     left: 0;
     width: 250px;
     height: 100vh;
-    background-color: #7fdd78;
+    background-color: #96AD78;
     color: #12312b;
     padding: 20px;
     box-sizing: border-box;
@@ -149,8 +149,8 @@ nav p{
 }
 
 nav div{
-    background-color: #bdffb8;
-    border: #3d9836 2px solid;
+    background-color: #DDFFB0;
+    border: #325C00 2px solid;
     border-radius: 15px;
     line-height: 30px;
     width: 200px;
@@ -189,13 +189,13 @@ nav a{
     width: 200px;
     height: 30px;
     line-height: 30px;
-    border: #3d9836 2px solid;
+    border: #325C00 2px solid;
     border-radius: 5px;
     margin: 15px 0px 0px 5px;
 }
 
 section{
-    background-color: #a8e6a3;
+    background-color: #B5D191;
     border: #12312b 3px solid;
     border-radius: 20px;
     width: 950px;
@@ -233,7 +233,7 @@ section a{
     height: 20px;
     line-height: 20px;
     border: #12312b 2px solid;
-    background-color: #ffffff;
+    background-color: #000000;
     border-radius: 36px;
     margin-right: 5px;
     margin-top: -15px;

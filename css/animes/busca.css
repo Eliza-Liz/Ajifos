@@ -112,28 +112,28 @@ header a{
 }
 
 #roxo-fantasia{
-    background: linear-gradient(to left, #e26dff, #a7004a);
-    color: #12312b;
+    background: #D14571;
+    color: #FFFFff;
 }
 
 #azul-terror{
-    background: linear-gradient(to right, #09269f, #12f5f5);
-    color:#12f5f5
+    background: #B83D64;
+    color:#FFFFff
 }
 
 #vermelho-romance{
-    background: linear-gradient(to left, #e74242, #66000f);
-    color: #e26dff;
+    background: #9E3456;
+    color: #FFFFff;
 }
 
 #verde-cotidiano{
-    background: linear-gradient(to right, #3d9836, #00b591);
-    color: #12312b;
+    background: #852C48;
+    color: #ffffff;
 }
 
 #amarelo-comedia{
-    background: linear-gradient(to left, #ffee0b, #c88d03);
-    color: #8c6405;
+    background: #6B233A;
+    color: #ffffff;
 }
 
 a{

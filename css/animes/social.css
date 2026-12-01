@@ -247,3 +247,46 @@ section h2::after{
     margin-left: 50px;
 }
 
+section div{
+    background-color: #f4f1e6;
+    border: #12312b 3px solid;
+    border-radius: 20px;
+    width: 750px;
+    height: 150px;
+    margin-left: 75px;
+    margin-top: 30px;
+}
+
+section div input{
+    margin-left: 10px;
+    margin-top: 5px;
+    width: 600px;
+    height: 30px;
+    border: #12312b 3px solid;
+    border-radius: 36px;
+    text-align: center;
+    line-height: 30px;
+
+}
+
+#n{
+    margin-left: 10px;
+    margin-top: 5px;
+    width:720px;
+    height: 80px;
+    border: #12312b 3px solid;
+    border-radius: 15px;
+    text-align: center;
+    line-height: 80px;
+}
+
+section div button{
+    margin-left: 5px;
+    margin-top: 5px;
+    border: #12312b 3px solid;
+    width: 100px;
+    height: 30px;
+    background-color: #ffffff;
+    line-height: 30px;
+    border-radius: 36px;
+}

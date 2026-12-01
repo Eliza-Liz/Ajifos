@@ -20,7 +20,7 @@
 }
 
 body{
-    background-color: #edbaff;
+    background-color: #E1A8FF;
     color: #12312b;
 }
 
@@ -123,7 +123,7 @@ a{
     left: 0;
     width: 250px;
     height: 100vh;
-    background-color: #d252ff;
+    background-color: #A874AD;
     color: #12312b;
     padding: 20px;
     box-sizing: border-box;
@@ -152,7 +152,7 @@ nav p{
 
 nav div{
     background-color: #f0c6ff;
-    border: #69008f 2px solid;
+    border: #593E5C 2px solid;
     border-radius: 15px;
     line-height: 30px;
     width: 200px;
@@ -186,18 +186,18 @@ nav a{
     font-family: "Inter";
     font-size: 15px;
     text-align:center;
-    color: #69008f;
+    color: #593E5C;
     display: inline-block;
     width: 200px;
     height: 30px;
     line-height: 30px;
-    border: #69008f 2px solid;
+    border: #593E5C 2px solid;
     border-radius: 5px;
     margin: 15px 0px 0px 5px;
 }
 
 section{
-    background-color: #c685dd;
+    background-color: #CA8BD1;
     border: #12312b 3px solid;
     border-radius: 20px;
     width: 950px;

@@ -37,11 +37,15 @@
             <h1>Mural de Comentarios</h1>
             <p class="simbolo">Feed ao Vivo</p>
             <h2></h2>
-            <form action="/comentario" method="get">
+            <div>
                 <input type="search" id="buscar-titulo" name="a" placeholder="Sobre qual obra você quer comentar?">
-                <button onclick="Escolha()">Classificação</button>
-                
-            </form>
+                <button popovertarget="opcoesPopover"> ★★★★★ 5</button>
+                <div id="opcoesPopover" popover>
+                    <button >Opção 1</button>
+                    <button type="button">Opção 2</button>
+                </div>
+                <input type="text" id="n" name="n" placeholder="Escreva aqui">
+            </div>
         </section>
     </main>
 </body>
