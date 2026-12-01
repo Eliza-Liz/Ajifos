@@ -370,7 +370,7 @@ button{
     }
 
     section h2::after{
-        width: 310px;
+        width: 300px;
         margin-left: 10px;
     }
 }
