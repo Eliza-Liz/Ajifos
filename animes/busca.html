@@ -14,7 +14,8 @@
             <h3 id="laranja" class="simbolo">Animes</h3>
             <a href="#" id="verde">+Novo Regristro</a>
         </header>
-        <nav class="barra">
+        <button id="bnt-escondido" class="bnt-abrir" onclick="abrirBarra()">☰ Menu</button>
+        <nav class="barra" id="barra">
             <h2>AJIFOS</h2>
             <p>Regriste seus Hobbies.</p>
             <div>
@@ -35,9 +36,10 @@
         <section>
             <h2>EXPLORAR CATÁLOGO</h2>
             <h1>Buscar no Ajifos</h1>
-            <form action="/buscar" method="get">
+            <form action="" method="get">
                 <input type="search" id="campo-de-busca" name="q" placeholder="Digite o anime que você procura">
             </form>
+
             <h3>CATEGORIAS:</h2>
             <a href="#" id="roxo-fantasia">Fantasia</a>
             <a href="#" id="azul-terror">Terror</a>
@@ -46,5 +48,6 @@
             <a href="#" id="amarelo-comedia">Comedia</a>
         </section>
     </main>
+    <script src="menu.js"></script>
 </body>
 </html>
