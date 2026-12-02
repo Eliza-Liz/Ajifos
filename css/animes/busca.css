@@ -378,15 +378,12 @@ section a{
 
     section h3{
         font-size: 15px;
-        margin-top: -5px;
         margin-left: 10px;
-        margin-bottom: -30px;
     }
 
     section h1{
         font-size: 25px;
         text-align: center;
-        display: block;
         width: 200px;
         margin-bottom: -15px;
     }
@@ -395,16 +392,17 @@ section a{
         width: 300px;
         height: 20px;
         font-size: 15px;
-        margin-right: 10px;
+        margin-left: 10px;
     }
 
     section a{
         font-size: 10px;
         width: 90px;
         height: 20px;
-        margin-left: 5px;
-        margin-right: 0;
-        margin-top: 0;
+        margin-left: 10px;
+        margin-right: 10px;
+        line-height: 20px;
+        margin-top: 20px;
     }
 
     section h2::after{
