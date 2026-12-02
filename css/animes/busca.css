@@ -380,7 +380,7 @@ section a{
     }
 
     section h1{
-        font-size: 15px;
+        font-size: 25px;
         text-align: center;
         margin-left: 10px;
         display: block;
@@ -390,7 +390,9 @@ section a{
 
     input{
         width: 300px;
-        height: 20px
+        height: 20px;
+        font-size: 15px;
+        margin-right: 10px;
     }
 
     section a{
