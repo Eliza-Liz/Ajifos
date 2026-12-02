@@ -280,13 +280,14 @@ section div input{
     line-height: 80px;
 }
 
-section div button{
+section select{
     margin-left: 5px;
     margin-top: 5px;
-    border: #12312b 3px solid;
-    width: 100px;
+    border: #12312b 2px solid;
+    width: 120px;
     height: 30px;
     background-color: #ffffff;
     line-height: 30px;
     border-radius: 36px;
+    text-align: center;
 }

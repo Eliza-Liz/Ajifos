@@ -40,12 +40,16 @@
             <div>
                 <form action="" method="get">
                     <input type="search" id="buscar-titulo" name="a" placeholder="Sobre qual obra você quer comentar?">
-                    <button popovertarget="opcoesPopover"> ★★★★★ 5</button>
-                    <div id="opcoesPopover" popover>
-                        <button >Opção 1</button>
-                        <button type="button">Opção 2</button>
-                    </div>
-                <input type="text" id="n" name="n" placeholder="Escreva aqui">
+                    <select name="Estrelas" id="Estrelas">
+                        <option value="5">★★★★★ 5</option>
+                        <option value="4">★★★★☆ 4</option>
+                        <option value="3">★★★☆☆ 3</option>
+                        <option value="2">★★☆☆☆ 2</option>
+                        <option value="1">★☆☆☆☆ 1</option>
+                    </select>
+                </form>
+                <form action="" method="get">
+                    <input type="text" id="n" name="n" placeholder="Escreva aqui">
                 </form>
             </div>
         </section>
