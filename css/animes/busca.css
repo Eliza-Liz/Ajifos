@@ -387,6 +387,7 @@ section a{
         font-size: 25px;
         text-align: center;
         width: 200px;
+        margin-left: 100px;
         margin-bottom: -15px;
     }
 
@@ -405,10 +406,5 @@ section a{
         margin-right: 10px;
         line-height: 20px;
         margin-bottom:5px;
-    }
-
-    section h2::after{
-        width: 320px;
-        margin-left: 10px;
     }
 }
