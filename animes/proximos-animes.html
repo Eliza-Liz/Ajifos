@@ -27,18 +27,30 @@
                 <a href="../livros/menu.html" class="simbolo" id="roxo-claro">Livros</a>
             </div>
             <a href="../index.html">Menu</a>   
-            <a href="busca.html" id="branco-borda">Buscar</a> 
+            <a href="busca.html">Buscar</a> 
             <a href="menu-anime.html">Meus animes</a>
             <a href="social.html">Social</a>
-            <a href="proximos-animes.html">Proximos Lançamentos</a>
-            <a href="#">Configurações</a>
+            <a href="proximos-animes.html" id="branco-borda">Proximos Lançamentos</a>
+            <a href="configuracoes.html">Configurações</a>
         </nav>
         <section>
-            <h2>EXPLORAR CATÁLOGO</h2>
-            <h1>Buscar no Ajifos</h1>
-            <form action="" method="get">
-                <input type="search" id="campo-de-busca" name="q" placeholder="Digite o anime que você procura">
-            </form>
+            <h2>CALENDÁRIO & ESTREIAS</h2>
+            <h1>Animes da Temporada</h1>
+            <select name="selecaoDasTemporadas" id="temporadas">
+                <option value="temporadaAtual"> Temporada Atual</option>
+                <option value="temporadaAnterior"> Temporada Anterior</option>
+            </select>
+            <h2 id="pontinhos"></h2>
+            <div>
+                <p id="pgum">Julho - Quinta-feira</p>
+                <p class="simbolo" id="pgdois">Hype 98%</p>
+                <h2>Dandadan - 2ª Temporada</h2>
+                <p>Science SARU</p>
+                <p>Descrição</p>
+                <img src="../img/dandadanCapa.webp" alt="Capa do anime Dandadan">
+                
+                <button>Receba Lembretes de Estreia</button>
+            </div>
         </section>
     </main>
     <script src="menu.js"></script>

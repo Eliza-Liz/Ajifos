@@ -111,31 +111,6 @@ header a{
     color: #ffffff;
 }
 
-#roxo-fantasia{
-    background: #D14571;
-    color: #FFFFff;
-}
-
-#azul-terror{
-    background: #B83D64;
-    color:#FFFFff
-}
-
-#vermelho-romance{
-    background: #9E3456;
-    color: #FFFFff;
-}
-
-#verde-cotidiano{
-    background: #852C48;
-    color: #ffffff;
-}
-
-#amarelo-comedia{
-    background: #6B233A;
-    color: #ffffff;
-}
-
 a{
     text-decoration: none;
 }
@@ -219,20 +194,6 @@ nav a{
     margin: 15px 0px 0px 5px;
 }
 
-input{
-    font-family: "Playfair-Display-Bold";
-    font-size: 25px;
-    color: #12312b;
-    background-color: #ffffff;
-    border: #12312b 3px solid;
-    width: 650px;
-    height: 50px;
-    border-radius: 36px;
-    margin-left: 150px;
-    line-height: 50px;
-    text-align: center;
-}
-
 section{
     background-color: #f7e6c4;
     border: #12312b 3px solid;
@@ -241,6 +202,7 @@ section{
     height: 1000px;
     line-height: 50px;
     margin-left: 260px;
+    margin-top: -20px;
 }
 
 section h2{
@@ -258,6 +220,19 @@ section h1{
     text-align:center;
     font-size: 34px;
     margin-top: -15px;
+}
+
+section select{
+    margin-left: 120px;
+    margin-top: 5px;
+    border: #12312b 3px solid;
+    width: 700px;
+    height: 30px;
+    background-color: #ffffff;
+    line-height: 30px;
+    border-radius: 30px;
+    text-align: center;
+    font-size: 17px;
 }
 
 section h3{
@@ -283,6 +258,86 @@ section a{
     margin-right: 15px;
     margin-left: 110px;
     margin-top: 30px;
+}
+
+#pontinhos{
+    content: "";
+    display: block;
+    width: 850px;
+    height: 6px;
+    background-color: orange;
+    margin-top: 10x;
+    margin-left: 25px;
+}
+
+section div{
+    width: 700px;
+    background-color: #f0d9a8;
+    border: #12312b 3px solid;
+    border-radius: 20px;
+    margin: 30px 0 0 120px;
+}
+
+#pgum{
+    width: 100px;
+    height: 20px;
+    font-size: 10px;
+    text-align: center;
+    color: #ffffff;
+    line-height: 20px;
+    display: inline-block;
+    background-color: #4a6b62;
+    border: #12312b 2px solid;
+    margin-left: 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+#pgdois{
+    display: inline-block;
+    width: 100px;
+    height: 20px;
+    font-size: 10px;
+    text-align: center;
+    color: #ffffff;
+    line-height: 20px;
+    background-color: #4a6b62;
+    border: #12312b 2px solid;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+section div h2{
+    font-family: "Inter";
+    font-size: 20px;
+    color: #12312b;
+    margin-top: -15px;
+}
+
+section div p{
+    font-size: 15px;
+    margin-left: 204px;
+    margin-top: -28px;
+}
+
+section div img{
+    width: 170px;
+    height: 220px;
+    display: inline;
+    margin-left: 20px;
+    margin-top: -75px;
+}
+
+section div button{
+    display: inline;
+    width: 450px;
+    height: 30px;
+    line-height: 30px;
+    background-color: #ffffff;
+    color: #12312b;
+    border: #12312b 2px solid;
+    border-radius: 10px;
+    margin-left: 10px;
 }
 
 @media (max-width: 394px){
