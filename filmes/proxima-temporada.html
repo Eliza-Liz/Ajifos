@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proximos Filmes</title>
+    <link rel="stylesheet" href="../css/animes/proximos-animes.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h2>AJIFOS</h2>
+            <p>Registre seus Hobbies.</p>
+            <h3 id="laranja" class="simbolo">Filmes</h3>
+            <a href="#" id="verde">+Novo Regristro</a>
+        </header>
+        <button id="bnt-escondido" class="bnt-abrir" onclick="abrirBarra()">☰ Menu</button>
+        <nav class="barra" id="barra">
+            <h2>AJIFOS</h2>
+            <p>Regriste seus Hobbies.</p>
+            <div>
+                <h3> FICHÁRIO ATIVO:</h3>
+                <a href="../animes/menu-anime.html" class="simbolo" id="laranja">Animes</a>
+                <a href="../jogos/menu.html" class="simbolo" id="azul-claro">Jogos</a>
+                <a href="../series/menu.html" class="simbolo" id="verde-claro">Series</a>
+                <a href="menu.html" class="simbolo" id="vermelho-claro">Filmes</a>
+                <a href="../livros/menu.html" class="simbolo" id="roxo-claro">Livros</a>
+            </div>
+            <a href="../index.html">Menu</a>   
+            <a href="busca.html">Buscar</a> 
+            <a href="menu.html">Meus Filmes</a>
+            <a href="social.html">Social</a>
+            <a href="proxima-temporada.html" id="branco-borda">Proximos Lançamentos</a>
+            <a href="configuracoes.html">Configurações</a>
+        </nav>
+        <section>
+            <h2>CALENDÁRIO & ESTREIAS</h2>
+            <h1>Animes da Temporada</h1>
+            <select name="selecaoDasTemporadas" id="temporadas">
+                <option value="temporadaAtual"> Temporada Atual</option>
+                <option value="temporadaAnterior"> Temporada Anterior</option>
+            </select>
+            <h2 id="pontinhos"></h2>
+            <div>
+                <p id="pgum">Julho - Quinta-feira</p>
+                <p class="simbolo" id="pgdois">Hype 98%</p>
+                <h2>Dandadan - 2ª Temporada</h2>
+                <p>Science SARU</p>
+                <p>Descrição</p>
+                <img src="../img/dandadanCapa.webp" alt="Capa do anime Dandadan">
+                
+                <button>Receba Lembretes de Estreia</button>
+            </div>
+        </section>
+    </main>
+    <script src="menu.js"></script>
+</body>
+</html>
