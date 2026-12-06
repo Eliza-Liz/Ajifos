@@ -20,7 +20,7 @@
 }
 
 body{
-    background-color: #f4f1e6;
+    background-color: #d0e7ec;
     color: #12312b;
 }
 
@@ -146,7 +146,7 @@ a{
     left: 0;
     width: 250px;
     height: 100vh;
-    background-color: #f0d9a8;
+    background-color: #62d7f1;
     color: #12312b;
     padding: 20px;
     box-sizing: border-box;
@@ -174,8 +174,8 @@ nav p{
 }
 
 nav div{
-    background-color: #f7e6c4;
-    border: #c98f2c 2px solid;
+    background-color: #bae9f4;
+    border: #004388 2px solid;
     border-radius: 15px;
     line-height: 30px;
     width: 200px;
@@ -209,12 +209,12 @@ nav a{
     font-family: "Inter";
     font-size: 15px;
     text-align:center;
-    color: #12312b;
+    color: #004388;
     display: inline-block;
     width: 200px;
     height: 30px;
     line-height: 30px;
-    border: #c98f2c 2px solid;
+    border: #004388 2px solid;
     border-radius: 5px;
     margin: 15px 0px 0px 5px;
 }
@@ -234,7 +234,7 @@ input{
 }
 
 section{
-    background-color: #f7e6c4;
+    background-color: #bae9f4;
     border: #12312b 3px solid;
     border-radius: 20px;
     width: 950px;
