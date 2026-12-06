@@ -106,34 +106,9 @@ header a{
     border: #12312b 2px solid;
 }
 
-#verde-borda{
-    background-color: #12312b;
-    color: #ffffff;
-}
-
-#roxo-fantasia{
-    background: #D14571;
-    color: #FFFFff;
-}
-
-#azul-terror{
-    background: #B83D64;
-    color:#FFFFff
-}
-
-#vermelho-romance{
+#vermelho-categoria{
     background: #9E3456;
     color: #FFFFff;
-}
-
-#verde-cotidiano{
-    background: #852C48;
-    color: #ffffff;
-}
-
-#amarelo-comedia{
-    background: #6B233A;
-    color: #ffffff;
 }
 
 a{

@@ -20,7 +20,7 @@
 }
 
 body{
-    background-color: #f4f1e6;
+    background-color: #ffd8d6;
     color: #12312b;
 }
 
@@ -103,7 +103,7 @@ header a{
 
 #branco-borda{
     background-color: white;
-    border: #12312b 2px solid;
+    border: #b10000 2px solid;
 }
 
 #verde-borda{
@@ -111,29 +111,9 @@ header a{
     color: #ffffff;
 }
 
-#roxo-fantasia{
-    background: #D14571;
-    color: #FFFFff;
-}
-
-#azul-terror{
-    background: #B83D64;
-    color:#FFFFff
-}
-
-#vermelho-romance{
+#vermelho-categoria{
     background: #9E3456;
     color: #FFFFff;
-}
-
-#verde-cotidiano{
-    background: #852C48;
-    color: #ffffff;
-}
-
-#amarelo-comedia{
-    background: #6B233A;
-    color: #ffffff;
 }
 
 a{
@@ -146,7 +126,7 @@ a{
     left: 0;
     width: 250px;
     height: 100vh;
-    background-color: #f0d9a8;
+    background-color: #ff6770;
     color: #12312b;
     padding: 20px;
     box-sizing: border-box;
@@ -174,8 +154,8 @@ nav p{
 }
 
 nav div{
-    background-color: #f7e6c4;
-    border: #c98f2c 2px solid;
+    background-color: #f5aaa5;
+    border: #b10000 2px solid;
     border-radius: 15px;
     line-height: 30px;
     width: 200px;
@@ -209,12 +189,12 @@ nav a{
     font-family: "Inter";
     font-size: 15px;
     text-align:center;
-    color: #12312b;
+    color: #b10000;
     display: inline-block;
     width: 200px;
     height: 30px;
     line-height: 30px;
-    border: #c98f2c 2px solid;
+    border: #b10000 2px solid;
     border-radius: 5px;
     margin: 15px 0px 0px 5px;
 }
@@ -234,7 +214,7 @@ input{
 }
 
 section{
-    background-color: #f7e6c4;
+    background-color: #f5aaa5;
     border: #12312b 3px solid;
     border-radius: 20px;
     width: 950px;
@@ -283,6 +263,11 @@ section a{
     margin-right: 15px;
     margin-left: 110px;
     margin-top: 30px;
+}
+
+
+button{
+    display: none;
 }
 
 @media (max-width: 394px){
