@@ -16,29 +16,30 @@
         </header>
         <section>
             <h1>Regristrar Hobby</h1>
-            <input type="file">
-            <label for="status">Status</label>
-            <select name="statusName" id="status">
+            <label for="image" class="imageInserir">+</label>
+            <input type="file" id="image" name="inserirImage">
+            <label for="status" class="mudarStatus">Status:</label>
+            <select name="statusName" id="status" class="selectFine">
                 <option value="emAndamento">Em Andamento</option>
                 <option value="concluido">Concluido</option>
                 <option value="planejado">Planejado</option>
             </select>
-            <label for="nota">Nota (1 a 5★)</label>
-            <select name="Estrelas" id="nota">
+            <label for="nota" class="inserirNota">Nota (1 a 5★)</label>
+            <select name="Estrelas" id="nota" class="inserirEstrela">
                 <option value="5">★★★★★ 5</option>
                 <option value="4">★★★★☆ 4</option>
                 <option value="3">★★★☆☆ 3</option>
                 <option value="2">★★☆☆☆ 2</option>
                 <option value="1">★☆☆☆☆ 1</option>
             </select>
-            <label for="descricao">Descrição</label>
-            <input type="text" id="descricao">
-            <label for="number">Numero de capitulos</label>
-            <input type="number" name="numero" id="number">
-            <label for="editora">Editora</label>
-            <input type="text" id="editora">
-            <label for="ano">Data de lançamento</label>
-            <input type="date" id="ano">
+            <label for="descricao" class="inserirDescricao">Descrição:</label>
+            <input type="text" id="descricao" class="descricaoInserir">
+            <label for="number" class="inserirPgn">Numero de capitulos:</label>
+            <input type="number" name="numero" id="number" class="pgnInserir">
+            <label for="editora" class="inserirEditora">Editora:</label>
+            <input type="text" id="editora" class="editoraInserir">
+            <label for="ano" class="dataDeLancamento">Data de lançamento:</label>
+            <input type="date" id="ano" class="lancamentoData">
         </section>
     </main>
 </body>
