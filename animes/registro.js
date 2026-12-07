@@ -9,6 +9,24 @@ const supabaseClient = window.supabase.createClient(
 
 console.log("Supabase conectado!");
 
+const inputImagem = document.getElementById('image');
+const labelPreview = document.querySelector('.imageInserir');
+
+inputImagem.addEventListener('change', function(event) {
+  const arquivo = event.target.files[0];
+
+  if (arquivo) {
+    // Gera a URL local da imagem
+    const urlImagem = URL.createObjectURL(arquivo);
+    
+    // Aplica no CSS da label
+    labelPreview.style.backgroundImage = `url('${urlImagem}')`;
+    
+    // Remove o sinal de '+' para não ficar em cima da foto
+    labelPreview.textContent = ''; 
+  }
+});
+
 const formAnime = document.getElementById("formAnime");
 
 formAnime.addEventListener("submit", async (event) => {
@@ -82,3 +100,4 @@ formAnime.addEventListener("submit", async (event) => {
     alert("Anime cadastrado com sucesso!");
     formAnime.reset();
 });
+
