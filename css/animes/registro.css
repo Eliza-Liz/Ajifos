@@ -124,7 +124,6 @@ input[type="file"]{
 
 .mudarStatus{
     display: block;
-    margin-top: -290px;
     margin-left: 260px;
     font-size: 20px;
 }
@@ -220,5 +219,23 @@ input[type="file"]{
     border-radius: 15px;
     height: 30px;
     width: 120px;
+    text-align: center;
+}
+
+.inserirName{
+    display: block;
+    margin-top: -290px;
+    margin-left: 260px;
+    font-size: 20px;
+}
+
+.nomeInserir{
+    display: block;
+    margin-left: 320px;
+    margin-top: -39px;
+    border: #12312b 2px solid;
+    border-radius: 15px;
+    height: 30px;
+    width: 400px;
     text-align: center;
 }
