@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/animes/registro.css">
+    <title>Regristro</title>
+</head>
+<body>
+    <main>
+        <header>
+            <h2>AJIFOS</h2>
+            <p>Registre seus Hobbies.</p>
+            <h3 id="laranja" class="simbolo">Animes</h3>
+            <a href="menu-anime.html">X</a>
+        </header>
+        <section>
+            <h1>Regristrar Hobby</h1>
+            <input type="file">
+            <label for="status">Status</label>
+            <select name="statusName" id="status">
+                <option value="emAndamento">Em Andamento</option>
+                <option value="concluido">Concluido</option>
+                <option value="planejado">Planejado</option>
+            </select>
+            <label for="nota">Nota (1 a 5★)</label>
+            <select name="Estrelas" id="nota">
+                <option value="5">★★★★★ 5</option>
+                <option value="4">★★★★☆ 4</option>
+                <option value="3">★★★☆☆ 3</option>
+                <option value="2">★★☆☆☆ 2</option>
+                <option value="1">★☆☆☆☆ 1</option>
+            </select>
+            <label for="descricao">Descrição</label>
+            <input type="text" id="descricao">
+            <label for="number">Numero de capitulos</label>
+            <input type="number" name="numero" id="number">
+            <label for="editora">Editora</label>
+            <input type="text" id="editora">
+            <label for="ano">Data de lançamento</label>
+            <input type="date" id="ano">
+        </section>
+    </main>
+</body>
+</html>
