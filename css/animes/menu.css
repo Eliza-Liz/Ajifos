@@ -22,8 +22,6 @@
 body{
     background-color: #f4f1e6;
     color: #12312b;
-    width: 100vh;
-    height: 100vh;
 }
 
 header{
@@ -205,7 +203,7 @@ section{
     background-color: #f7e6c4;
     border: #12312b 3px solid;
     border-radius: 20px;
-    width: 950px;
+    width: 80vh;
     height: 1000px;
     line-height: 50px;
     margin-left: 260px;
