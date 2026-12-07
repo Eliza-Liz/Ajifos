@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/livros/configuracoes.css">
+    <title>Meus livros</title>
+</head>
+<body>
+    <header>
+        <h2>AJIFOS</h2>
+        <p>Registre seus Hobbies.</p>
+        <h3 id="azul-claro" class="simbolo">Livros</h3>
+        <a href="#" id="verde">+Novo Regristro</a>
+    </header>
+    <button id="bnt-escondido" class="bnt-abrir" onclick="abrirBarra()">☰ Menu</button>
+    <nav class="barra">
+        <h2>AJIFOS</h2>
+        <p>Regriste seus Hobbies.</p>
+        <div>
+            <h3> FICHÁRIO ATIVO:</h3>
+            <a href="../animes/menu-anime.html" class="simbolo" id="laranja">Animes</a>
+            <a href="..menu.html" class="simbolo" id="azul-claro">Jogos</a>
+            <a href="../series/menu.html" class="simbolo" id="verde-claro">Series</a>
+            <a href="../filmes/menu.html" class="simbolo" id="vermelho-claro">Filmes</a>
+            <a href="../livros/menu.html" class="simbolo" id="roxo-claro">Livros</a>
+        </div>
+        <a href="../index.html">Menu</a>   
+        <a href="busca.html">Buscar</a> 
+        <a href="menu.html">Meus Livros</a>
+        <a href="social.html">Social</a>
+        <a href="proxima-temporada.html">Proximos Lançamentos</a>
+        <a href="configuracoes.html" id="branco-borda">Configurações</a>
+    </nav>
+    <main>
+        <section>
+            <h3>PREFERÊNCIAS DAS CONFIGURAÇÕES</h3>
+            <h1>Configurações</h1>
+            <h2 id="pontinhos"></h2>
+            <div>
+                <form action="" method="get">
+                    <h2>Perfil de Colecionador</h2>
+
+                    <label for="nomeExibicao">Nome da Exibição</label><br>
+                    <input type="search" id="nomeExibicao" name="a" placeholder="Digite o nome correto."><br>
+                    <select name="ficharios" id="fichariosCorretos">
+                        <option value="animes">Animes</option>
+                        <option value="jogos">Jogos</option>
+                        <option value="series">Series</option>
+                        <option value="filmes">Filmes</option>
+                        <option value="livros">Livros</option>
+                    </select>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="menu.js"></script>
+</body>
+</html>
