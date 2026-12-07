@@ -382,6 +382,7 @@ section select{
 
     section h2{
         width: 347px;
+        margin-left: 5px;
     }
 
     section h3{
@@ -395,7 +396,7 @@ section select{
         font-size: 15px;
         text-align: center;
         width: 200px;
-        margin-left: 90px;
+        margin-left: 10px;
         margin-bottom: -15px;
     }
 
@@ -403,19 +404,34 @@ section select{
         height: 20px;
         width: 70px;
         font-size: 10px;
+        margin-left: 40px;
     }
 
     section div{
         width: 300px;
         height: 100px;
+        margin-left: 10px;
     }
 
     section div input{
-        width: 280px;
+        width: 100px;
         height: 30px;
         font-size: 15px;
         margin-left: 5px;
     }
+
+    section div select{
+        width: 60px;
+        height: 30px;
+        font-size: 15px;
+    }
+
+    .comentarios{
+        width: 100px;
+        height: 60px;
+        font-size: 15px;
+        margin-left: 5px;
+    } 
 
     section a{
         font-size: 15px;
