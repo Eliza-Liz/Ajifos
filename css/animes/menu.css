@@ -22,6 +22,8 @@
 body{
     background-color: #f4f1e6;
     color: #12312b;
+    width: 100vh;
+    height: 100vh;
 }
 
 header{
