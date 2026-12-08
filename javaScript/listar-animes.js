@@ -1,47 +1,61 @@
-async function carregarAnimes() {
+const supabaseBusca = window.supabaseClient;
 
+console.log("listar-animes.js carregou!");
+
+
+const formBusca = document.getElementById("formBusca");
+const campoBusca = document.getElementById("campo-de-busca");
+const modalBusca = document.getElementById("modalBusca");
+
+console.log("Formulário encontrado:", formBusca);
+
+async function carregarAnimes(nomePesquisado) {
     const lista = document.getElementById("listaAnimes");
     const modelo = document.getElementById("modeloAnime");
+    const nome = nomePesquisado.trim();
 
-    const { data: animes, error } = await supabaseClient
+    if (!nome) {
+        alert("Digite o nome de um anime para pesquisar.");
+        return;
+    }
+
+    lista.innerHTML = "Pesquisando...";
+
+    const { data: animes, error } = await supabaseBusca
         .from("Animes")
         .select("*")
+        .ilike("nome", `%${nome}%`)
         .order("nome", { ascending: true });
 
     if (error) {
         console.error("Erro ao buscar animes:", error);
         lista.textContent = "Não foi possível carregar os animes.";
+        modalBusca.showModal();
         return;
     }
 
+    console.log("Animes encontrados:", animes);
+
     lista.innerHTML = "";
 
-    animes.forEach((anime) => {
+    if (animes.length === 0) {
+        lista.textContent = "Nenhum anime encontrado.";
+        modalBusca.showModal();
+        return;
+    }
 
+    animes.forEach((anime) => {
         const cartao = modelo.content.cloneNode(true);
 
-        cartao.querySelector(".imagem-anime").src =
-            anime.image_url || "";
-
-        cartao.querySelector(".imagem-anime").alt =
-            anime.nome;
-
-        cartao.querySelector(".nome-anime").textContent =
-            anime.nome;
-
-        const statusFormatado = {
-            emAndamento: "Em andamento",
-            concluido: "Concluído",
-            planejado: "Planejado"
-        };
-
-        cartao.querySelector(".status-anime").textContent =
-            statusFormatado[anime.status] || anime.status;
+        cartao.querySelector(".imagem-anime").src = anime.image_url || "";
+        cartao.querySelector(".imagem-anime").alt = anime.nome;
+        cartao.querySelector(".nome-anime").textContent = anime.nome;
+        cartao.querySelector(".status-anime").textContent = anime.status || "";
 
         cartao.querySelector(".nota-anime").textContent =
-            "★".repeat(anime.estrelas) +
-            "☆".repeat(5 - anime.estrelas) +
-            " (" + anime.estrelas + "/5)";
+            anime.estrelas
+                ? "★".repeat(anime.estrelas) + "☆".repeat(5 - anime.estrelas)
+                : "";
 
         cartao.querySelector(".descricao-anime").textContent =
             anime.descricao || "";
@@ -49,8 +63,66 @@ async function carregarAnimes() {
         cartao.querySelector(".episodios-anime").textContent =
             "Nº de episódios: " + (anime.episodios ?? "Não informado");
 
+        const botao = cartao.querySelector(".adicionar-anime");
+
+        botao.addEventListener("click", () => {
+            adicionarColecao(anime.id, botao);
+        });
+
         lista.appendChild(cartao);
-    });
+    }); 
+
+    // Abre os resultados sobre a página atual
+    modalBusca.showModal();
 }
 
-carregarAnimes();
+formBusca.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    console.log("Botão Buscar foi acionado!");
+
+    carregarAnimes(campoBusca.value);
+});
+
+
+// Adicionar anime à coleção pessoal
+async function adicionarColecao(animeId, botao) {
+
+    const { data: { user }, error: erroUsuario } =
+        await supabaseBusca.auth.getUser();
+
+    if (erroUsuario || !user) {
+        alert("Você precisa estar logado para adicionar animes.");
+        return;
+    }
+
+    const { error } = await supabaseBusca
+        .from("MinhaColecaoAnimes")
+        .insert({
+            user_id: user.id,
+            anime_id: animeId
+        });
+
+    if (error) {
+
+        if (error.code === "23505") {
+            alert("Esse anime já está na sua coleção!");
+        } else {
+            console.error("Erro ao adicionar anime:", error);
+            alert("Não foi possível adicionar: " + error.message);
+        }
+
+        return;
+    }
+
+    alert("Anime adicionado à sua coleção!");
+
+    botao.textContent = "Adicionado!";
+    botao.disabled = true;
+}
+
+const fecharBusca = document.getElementById("fecharBusca");
+
+fecharBusca.addEventListener("click", () => {
+    modalBusca.close();
+});

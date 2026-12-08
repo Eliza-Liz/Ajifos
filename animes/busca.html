@@ -36,8 +36,9 @@
         <section>
             <h2>EXPLORAR CATÁLOGO</h2>
             <h1>Buscar no Ajifos</h1>
-            <form action="" method="get">
-                <input type="search" id="campo-de-busca" name="q" placeholder="Digite o anime que você procura">
+            <form id="formBusca">
+                <input type="search" id="campo-de-busca" placeholder="Digite o anime que você procura" >
+                <button type="submit" >Buscar</button>
             </form>
 
             <h3>CATEGORIAS:</h2>
@@ -47,6 +48,31 @@
             <a href="#" id="vermelho-categoria">Cotidiano</a>
             <a href="#" id="vermelho-categoria">Comedia</a>
         </section>
+        <dialog id="modalBusca" class="buscaModal">
+            <button type="button" id="fecharBusca" class="fechar-modal">X</button>
+            <h2 class="ajifos">AJIFOS</h2>
+            <p class="pDois">Registre seus Hobbies.</p>
+            <div id="listaAnimes"></div>
+            <template id="modeloAnime">
+
+                <article class="card-anime">
+
+                <img class="imagem-anime" src="" alt="">
+
+                <h3 class="nome-anime"></h3>
+
+                <p class="status-anime"></p>
+
+                <p class="nota-anime"></p>
+
+                <p class="episodios-anime"></p>
+
+                <p class="descricao-anime"></p>
+                <button type="button" class="adicionar-anime">+ Adicionar à minha coleção</button>
+                </article>
+            </template>
+        </dialog>
+
         <dialog id="modalRegistro" class="modal-registro">
             <button type="button" id="fecharRegistro" class="fechar-modal">X</button>
             <h1>Registrar Hobby</h1>
@@ -91,13 +117,13 @@
             </form>
         </dialog>
     </main>
-    <script src="../javaScript/menu.js"></script>
-
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-    <script src="../javaScript/registro.js"></script>
-
     <script src="../javaScript/supabase.js"></script>
+
+    <script src="../javaScript/menu.js"></script>
+
+    <script src="../javaScript/registro.js"></script>
 
     <script src="../javaScript/listar-animes.js"></script>
 </body>
