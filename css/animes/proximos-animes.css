@@ -57,11 +57,13 @@ header h3{
     margin: 10px 5px 10px 0px;
 }
 
-header a{
+.registro{
+    display: block;
     font-family: "Inter";
     font-size: 14px;
     color: #ffffff;
-    text-decoration: none;
+    background-color: #12312b;
+    border: #12312b 2px solid;
     text-align: center;
     width: 130px;
     height: 35px;
@@ -338,6 +340,281 @@ section div button{
     border: #12312b 2px solid;
     border-radius: 10px;
     margin-left: 10px;
+}
+
+.modal-registro {
+    width: 550px;
+    max-width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
+
+    margin: auto;
+    padding: 30px;
+
+    background-color: #f7e6c4;
+    color: #12312b;
+
+    border: 2px solid #c98f2c;
+    border-radius: 15px;
+}
+
+/* Fundo escurecido */
+.modal-registro::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* Formulário */
+
+
+dialog{
+
+    h1{
+        text-align: center;
+        margin-top: -30px;
+        margin-bottom: 15px;
+    }
+
+    .fechar-modal {
+        display: block;
+        width: 30px;
+        height: 30px;
+        border-radius: 10px;
+        margin-top: -20px;
+        margin-left: auto;
+        background-color: #12312b;
+        color: #ffffff;
+        border: #12312b 2px solid;
+        cursor: pointer;
+    }
+
+    .imageInserir{
+        display: block;
+        width: 200px;
+        height: 300px;
+        text-align: center;
+        line-height: 300px;
+        font-size: 100px;
+        background-color: #f4f1e6;
+        margin-left: 180px;
+        cursor: pointer;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    p{
+        text-align: center;
+        margin-left: 30px;
+        font-size: 18px;
+    }
+
+    .inserirName{
+        display: block;
+        margin-top: 10px;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .nomeInserir{
+        display: block;
+        margin-left: 5px;
+        width: 530px;
+        height: 30px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        text-indent: 12px
+    }
+
+    .mudarStatus{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .selectFine{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-align: center;
+    }
+
+    .inserirNota{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .inseriEstrela{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-align: center;
+    }
+
+    .inserirDescricao{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .descricaoInserir{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 90px;
+        width: 535px;
+        text-indent: 12px
+    }
+
+    #image {
+    display: none;
+    }
+
+    .inserirPgn{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .pgnInserir{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-indent: 12px
+    }
+
+    .inserirEstudio{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .estudioInserir{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-indent: 12px
+    }
+
+    .dataDeLancamento{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .lancamentoData{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-align: center;
+    }    
+
+    .registro{
+        display: block;
+        font-family: "Inter";
+        font-size: 14px;
+        color: #ffffff;
+        background-color: #12312b;
+        border: #12312b 2px solid;
+        text-align: center;
+        width: 130px;
+        height: 35px;
+        border-radius: 36px;
+        line-height: 35px;
+        margin: 20px 0px 0px 220px;
+    }
+}
+
+.card-anime{
+    display: block;
+    border: #12312b 2px solid;
+    width: 910px;
+    height: 230px;
+    margin-left: 10px;
+    margin-top: 20px;
+    background-color: #f4f1e6;
+    border-radius: 20px;
+}
+
+.imagem-anime{
+    width: 120px;
+    height: 200px;
+    margin-top: 15px;
+    margin-left: 14px;
+}
+
+.nome-anime{
+    display: block;
+    font-size: 18px;
+    margin-top: -230px;
+    margin-left: 150px;
+}
+
+.status-anime{
+    display: block;
+    font-size: 18px;
+    margin-top: -5px;
+    margin-left: 150px;
+    border: #12312b 2px solid;
+    background-color: #ffffff;
+    line-height: 20px;
+    width: 150px;
+    height: 20px; 
+    text-align: center;
+    border-radius: 10px;
+}
+
+.nota-anime{
+    display: block;
+    font-size: 15px;
+    margin-top: -24px;
+    margin-left: 320px;
+    border: #12312b 2px solid;
+    background-color: #ffffff;
+    line-height: 20px;
+    width: 150px;
+    height: 20px; 
+    text-align: center;
+    border-radius: 10px;
+}
+
+.episodios-anime{
+    display: block;
+    font-size: 15px;
+    margin-top: -24px;
+    margin-left: 490px;
+    border: #12312b 2px solid;
+    background-color: #ffffff;
+    line-height: 20px;
+    width: 150px;
+    height: 20px; 
+    text-align: center;
+    border-radius: 10px;
+}
+
+.descricao-anime{
+    display: block;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-left: 150px;
+    line-height: 1;
+    width: 730px;
 }
 
 @media (max-width: 394px){

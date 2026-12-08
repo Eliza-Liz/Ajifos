@@ -12,7 +12,7 @@
             <h2>AJIFOS</h2>
             <p>Registre seus Hobbies.</p>
             <h3 id="laranja" class="simbolo">Animes</h3>
-            <a href="#" id="verde">+Novo Regristro</a>
+            <button type="button" id="abrirRegistro" class="registro">+ Novo Registro</button>
         </header>
         <button id="bnt-escondido" class="bnt-abrir" onclick="abrirBarra()">☰ Menu</button>
         <nav class="barra" id="barra">
@@ -51,8 +51,59 @@
                 
                 <button>Receba Lembretes de Estreia</button>
             </div>
+            <dialog id="modalRegistro" class="modal-registro">
+            <button type="button" id="fecharRegistro" class="fechar-modal">X</button>
+            <h1>Registrar Hobby</h1>
+            <form id="formAnime">
+
+                <input type="file" id="image" accept="image/*">
+                <label for="image" class="imageInserir">+</label>
+                <p>Insira uma imagem</p>
+
+                <label for="nome" class="inserirName">Nome:</label>
+                <input type="text" id="nome"  class="nomeInserir">
+
+                <label for="status"class="mudarStatus" >Status:</label>
+                <select id="status" class="selectFine">
+                    <option value="emAndamento">Em andamento</option>
+                    <option value="concluido">Concluído</option>
+                    <option value="planejado">Planejado</option>
+                </select>
+
+                <label for="nota"class="inserirNota">Nota (1 a 5 estrelas):</label>
+                <select id="nota" class="inseriEstrela">
+                    <option value="5">★★★★★ 5</option>
+                    <option value="4">★★★★☆ 4</option>
+                    <option value="3">★★★☆☆ 3</option>
+                    <option value="2">★★☆☆☆ 2</option>
+                    <option value="1">★☆☆☆☆ 1</option>
+                </select>
+
+                <label for="descricao" class="inserirDescricao">Descrição:</label>
+                <input type="text" id="descricao" class="descricaoInserir">
+
+                <label for="number" class="inserirPgn">Número de capítulos:</label>
+                <input type="number" id="number" class="pgnInserir">
+
+                <label for="estudio" class="inserirEstudio">Estudio:</label>
+                <input type="text" id="estudio" class="estudioInserir">
+
+                <label for="ano" class="dataDeLancamento">Data de lançamento:</label>
+                <input type="date" id="ano" class="lancamentoData">
+
+                <button type="submit" class="registro">Cadastrar</button>
+            </form>
+        </dialog>
         </section>
     </main>
-    <script src="menu.js"></script>
+    <script src="../javaScript/menu.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="../javaScript/registro.js"></script>
+
+    <script src="../javaScript/supabase.js"></script>
+
+    <script src="../javaScript/listar-animes.js"></script>
 </body>
 </html>
