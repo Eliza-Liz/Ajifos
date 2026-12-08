@@ -32,7 +32,7 @@ header h2{
     font-family: "Playfair-Display-Bold";
     font-size: 24px;  
     text-align: right;
-    width: 350px;
+    width: 360px;
     height: 40px;
     margin: 10px 5px 10px 0px;  
 }
@@ -41,7 +41,7 @@ header p{
     font-family: "Inter";
     font-size: 14x;
     text-align: left;
-    width: 600px;
+    width: 500px;
     margin: 18px 0px 10px;   
 }
 
@@ -55,6 +55,22 @@ header h3{
     border: #12312b 3px solid;
     line-height: 30px;
     margin: 10px 5px 10px 0px;
+}
+
+header a{
+    display: block;
+    width: 100px;
+    height: 30px;
+    font-family: "Inter";
+    font-size: 14px;
+    text-align: center;
+    border: #12312b 2px solid;
+    border-radius: 36px;
+    line-height: 30px;
+    background-color: #12312b;
+    color: #FFFFff;
+    margin-top: 10px;
+    margin-right: 5px;
 }
 
 .registro{
@@ -429,6 +445,194 @@ display: none;
     border-radius: 20px;
     background-color: #4a6b62;
     color: #FFFFff;
+}
+
+
+.buscaBotao{
+    display: block;
+    width: 100px;
+    height: 50px;
+    background-color: #4a6b62;
+    border: #12312b 2px solid;
+    border-radius: 36px;
+    margin-top: -57px;
+    margin-left: 810px;
+    color: #f4f1e6;
+}
+
+dialog{
+
+    h1{
+        text-align: center;
+        margin-top: -30px;
+        margin-bottom: 15px;
+    }
+
+    .fechar-modal {
+        display: block;
+        width: 30px;
+        height: 30px;
+        border-radius: 10px;
+        margin-top: -20px;
+        margin-left: auto;
+        background-color: #12312b;
+        color: #ffffff;
+        border: #12312b 2px solid;
+        cursor: pointer;
+    }
+
+    .imageInserir{
+        display: block;
+        width: 200px;
+        height: 300px;
+        text-align: center;
+        line-height: 300px;
+        font-size: 100px;
+        background-color: #f4f1e6;
+        margin-left: 180px;
+        cursor: pointer;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    p{
+        text-align: center;
+        margin-left: 30px;
+        font-size: 18px;
+    }
+
+    .inserirName{
+        display: block;
+        margin-top: 10px;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .nomeInserir{
+        display: block;
+        margin-left: 5px;
+        width: 530px;
+        height: 30px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        text-indent: 12px
+    }
+
+    .mudarStatus{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .selectFine{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-align: center;
+    }
+
+    .inserirNota{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .inseriEstrela{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-align: center;
+    }
+
+    .inserirDescricao{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .descricaoInserir{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 90px;
+        width: 535px;
+        text-indent: 12px
+    }
+
+    #image {
+    display: none;
+    }
+
+    .inserirPgn{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .pgnInserir{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-indent: 12px
+    }
+
+    .inserirEstudio{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .estudioInserir{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-indent: 12px
+    }
+
+    .dataDeLancamento{
+        display: block;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .lancamentoData{
+        display: block;
+        margin-left: 5px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        height: 30px;
+        width: 535px;
+        text-align: center;
+    }    
+
+    .registro{
+        display: block;
+        font-family: "Inter";
+        font-size: 14px;
+        color: #ffffff;
+        background-color: #12312b;
+        border: #12312b 2px solid;
+        text-align: center;
+        width: 130px;
+        height: 35px;
+        border-radius: 36px;
+        line-height: 35px;
+        margin: 20px 0px 0px 220px;
+    }
 }
 
 

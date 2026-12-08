@@ -9,3 +9,7 @@ window.supabaseClient = window.supabase.createClient(
 
 console.log("Supabase conectado!");
 
+window.supabaseClient.auth.getSession().then(({ data, error }) => {
+    console.log("Verificação da sessão:", data.session);
+    console.log("Erro:", error);
+});

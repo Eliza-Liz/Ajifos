@@ -521,7 +521,7 @@ dialog{
     border: #12312b 2px solid;
     background-color: #ffffff;
     line-height: 20px;
-    width: 150px;
+    width: 170px;
     height: 20px; 
     text-align: center;
     border-radius: 10px;
@@ -534,6 +534,57 @@ dialog{
     margin-left: 150px;
     line-height: 1;
     width: 730px;
+}
+
+.adicionar-episodio{
+    width: 50px;
+    height: 25px;
+    display: block;
+    border: #12312b 2px solid;
+    margin-top: -125px;
+    margin-left: 680px;
+    border-radius: 36px;
+    background-color: #ffffff;
+}
+
+.novaAtualizacao{
+    width: 130px;
+    height: 25px;
+    display: block;
+    border: #12312b 2px solid;
+    margin-top: -25px;
+    margin-left: 740px;
+    border-radius: 36px;
+    background-color: #ffffff;
+}
+
+.modal-atualizacao{
+    width: 550px;
+    max-width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
+    height: 300px;
+
+    margin: auto;
+    padding: 30px;
+
+    background-color: #f7e6c4;
+    color: #12312b;
+
+    border: 2px solid #c98f2c;
+    border-radius: 15px;
+}
+
+
+.modal-atualizacao::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.salvarSubmit{
+    display: block;
+    width: 100px;
+    height: 30px;
+    background-color: #12312b;
 }
 
 @media (max-width: 394px){

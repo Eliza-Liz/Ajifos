@@ -9,6 +9,11 @@ const modalBusca = document.getElementById("modalBusca");
 
 console.log("Formulário encontrado:", formBusca);
 
+supabaseBusca.auth.getSession().then(({ data, error }) => {
+    console.log("Sessão atual:", data.session);
+    console.log("Erro da sessão:", error);
+});
+
 async function carregarAnimes(nomePesquisado) {
     const lista = document.getElementById("listaAnimes");
     const modelo = document.getElementById("modeloAnime");
@@ -88,30 +93,30 @@ formBusca.addEventListener("submit", (event) => {
 // Adicionar anime à coleção pessoal
 async function adicionarColecao(animeId, botao) {
 
-    const { data: { user }, error: erroUsuario } =
-        await supabaseBusca.auth.getUser();
+    const { data, error: erroSessao } =
+        await supabaseBusca.auth.getSession();
 
-    if (erroUsuario || !user) {
-        alert("Você precisa estar logado para adicionar animes.");
+    if (erroSessao || !data.session) {
+        alert("Você precisa entrar na sua conta para adicionar animes.");
         return;
     }
+
+    const usuarioLogado = data.session.user;
 
     const { error } = await supabaseBusca
         .from("MinhaColecaoAnimes")
         .insert({
-            user_id: user.id,
+            user_id: usuarioLogado.id,
             anime_id: animeId
         });
 
     if (error) {
-
         if (error.code === "23505") {
             alert("Esse anime já está na sua coleção!");
         } else {
             console.error("Erro ao adicionar anime:", error);
             alert("Não foi possível adicionar: " + error.message);
         }
-
         return;
     }
 

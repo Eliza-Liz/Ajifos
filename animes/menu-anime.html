@@ -57,9 +57,48 @@
                     <p class="episodios-anime"></p>
 
                     <p class="descricao-anime"></p>
+
+                    <button type="button" class="adicionar-episodio">+</button>
+                    <button type="button" class="novaAtualizacao">Nova Atualização</button>
                 </article>
             </template>
         </section>
+        <dialog id="modalAtualizacao" class="modal-atualizacao">
+            <button type="button" id="fecharAtualizacao" class="fechar-modal">
+                X
+            </button>
+
+            <h2>Atualizar Registro</h2>
+
+            <form id="formAtualizacao">
+
+                <label for="escolhaStatus">Status:</label>
+
+                <select id="escolhaStatus">
+                    <option value="Planejado">Planejado</option>
+                    <option value="Em andamento">Em andamento</option>
+                    <option value="Concluído">Concluído</option>
+                </select>
+
+                <label for="progresso">Progresso:</label>
+                <input
+                    type="number"
+                    id="progresso"
+                    min="0"
+                    placeholder="Episódios assistidos"
+                >
+
+                <label for="dataInicio">Data de início:</label>
+                <input type="date" id="dataInicio">
+
+                <label for="dataTermino">Data de término:</label>
+                <input type="date" id="dataTermino">
+
+                <button type="submit" class="salvarSubmit">Salvar atualização</button>
+
+            </form>
+
+        </dialog>
         <dialog id="modalRegistro" class="modal-registro">
             <button type="button" id="fecharRegistro" class="fechar-modal">X</button>
             <h1>Registrar Hobby</h1>
@@ -113,6 +152,6 @@
 
     <script src="../javaScript/menu.js"></script>
 
-    <script src="../javaScript/listar-animes.js"></script>
+    <script src="../javaScript/listar-minha-colecao.js"></script>
 </body>
 </html>
