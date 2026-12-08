@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/loggin.css">
+    <title>Ajifos</title>
+</head>
+<body>
+    <main>
+        <section>
+            <h1>Ajifos</h1>
+            <h2>Regriste seus Hobbys</h2>
+            <p>Escolha uma das abas ao lado para abrir sua biblioteca personalizada, acompanhar lançamentos e compartilhar suas opiniões</p>
+        </section>
+        <section>
+            <button type="button" id="entrarConta">Entrar</button>
+            <button type="button" id="cadastrarConta" class="branco">Cadastrar</button>
+        </section>
+        <dialog id="modalEntrar" class="modal-entrar">
+            <button type="button" id="fecharEntrar" class="fecharEntrar">X</button>
+            <h2>Ajifos</h2>
+            <h3>Regriste seus Hobbys</h3>
+            <label for="emailConta">Email:</label>
+            <input type="email" id="emailConta">
+
+            <label for="senhaConta">Senha:</label>
+            <input type="password" id="senhaConta">
+
+            <button type="button" id="confirmarEntrar" class="confirmEntrar">Entrar</button>
+
+            <p>Ou entre com:</p>
+            <button type="button" id="entrarGoogle" class="google">
+            <img src="img/google-image.jpeg" alt="Google">Google</button>
+        </dialog>
+        <dialog id="modalCadastrar" class="modalCadastrar">
+            <button type="button" id="fecharCadastrar" class="fecharEntrar">X</button>
+
+            <h2>Ajifos</h2>
+            <h3>Regriste seus Hobbys</h3>
+
+            <label for="contaEmail">Email:</label>
+            <input type="email" id="contaEmail">
+
+            <label for="contaSenha">Senha:</label>
+            <input type="password" id="contaSenha">
+
+            <label for="confirmContaSenha">Confirme senha:</label>
+            <input type="password" id="confirmContaSenha">
+
+            <label for="contaName">Nome do Usuario:</label>
+            <input type="text" id="userName">
+
+            <label for="nascData">Data de Nascimento:</label>
+            <input type="date" id="nascData">
+
+            <button type="button" id="confirmarCadastro" class="confirmCadastro">Cadastrar Conta</button>
+
+        </dialog>
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+        <script src="javaScript/supabase.js"></script>
+        <script src="javaScript/loggin.js"></script>
+    </main>
+</body>
+</html>

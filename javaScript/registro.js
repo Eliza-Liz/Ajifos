@@ -1,13 +1,4 @@
-const SUPABASE_URL = "https://tgvycapxgrbhvkwuekyg.supabase.co";
-
-const SUPABASE_ANON_KEY = "sb_publishable_D8noYlA53Oz70Xxt0-ZEuA_NDJ9a_iV";
-
-const supabaseClient = window.supabase.createClient(
-    SUPABASE_URL,
-    SUPABASE_ANON_KEY
-);
-
-console.log("Supabase conectado!");
+const supabaseClient = window.supabaseClient;
 
 const inputImagem = document.getElementById('image');
 const labelPreview = document.querySelector('.imageInserir');

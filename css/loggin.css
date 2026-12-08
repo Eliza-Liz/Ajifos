@@ -1,0 +1,258 @@
+@font-face {
+    font-family: "Playfair-Display-Bold";
+    src: url(../fontes/PlayfairDisplay-Bold.ttf)
+    format(truetype);
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Playfair-Display-Regular";
+    src: url(../fontes/PlayfairDisplay-Regular.ttf)
+    format(truetype);
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url(../fontes/Inter_18pt-Regular.ttf)
+    format(truetype);
+    font-weight: 400;
+    font-display: swap;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #e4efe8;
+    color: #4a6b62;
+}
+
+section{
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+    margin: 100px auto;
+}
+
+h1{
+    font-size: 148px;
+    font-family: "Playfair-Display-Bold";
+    text-align: center;
+    
+
+}
+
+h2{
+    font-size: 17px;
+    font-family: "Playfair-Display-Regular";
+    width: 250px;
+    height: 30px;
+    border: #12312b 2px solid;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 36px;
+    margin: 0px auto 20px;
+    
+    
+}
+
+p{
+    font-size: 16px;
+    font-family: "Inter";
+    text-align: center;
+    margin: 5px auto;
+
+}
+
+button{
+    width: 600px;
+    height: 50px;
+    background-color: #4a6b62;
+    border: #12312b 3px solid;
+    color: #ffffff;
+    font-size: 25px;
+    border-radius: 36px;
+    margin-top: 150px;
+}
+
+.branco{
+    background-color: #ffffff;
+    color: #12312b;
+    margin-top: 10px;
+}
+
+dialog {
+    width: 750px;
+    max-width: 90%;
+    height: 500px;
+    max-height: 85vh;
+    overflow-y: auto;
+
+    margin: auto;
+    padding: 30px;
+
+    background-color: #e4efe8;
+    color: #12312b;
+
+    border: 2px solid #12312b;
+    border-radius: 15px;
+}
+
+/* Fundo escurecido */
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.modal-entrar{
+
+    height: 450px;
+
+    .google {
+        width: 680px;
+        height: 45px;
+        margin-left: 50px;
+        margin-top: 5px;
+        background-color: white;
+        color: #12312b;
+        border: 1px solid #12312b;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .fecharEntrar{
+        display: inline-block;
+        width: 30px;
+        height: 30px;
+        line-height: 25px;
+        text-align: center;
+        margin-left: 670px;
+        font-size: 15px;
+        border-radius: 10px;
+        margin-top: 5px;
+    }
+
+    .google img {
+        width: 40px;
+    }
+
+    h2{
+        font-size: 60px;
+        border: none;
+        margin-top: -10px;
+    }
+
+    h3{
+        font-size: 15px;
+        font-family: "Playfair-Display-Regular";
+        width: 250px;
+        height: 30px;
+        border: #12312b 2px solid;
+        text-align: center;
+        line-height: 30px;
+        border-radius: 36px;
+        margin: 0px auto 20px;
+    }
+
+    label{
+        font-size: 20px;
+        display: block;
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+
+    input{
+        margin-left: 50px;
+        width: 680px;
+        height: 30px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        text-indent: 12px
+    }
+
+    .confirmEntrar{
+        width: 300px;
+        height: 30px;
+        line-height: 20px;
+        font-size: 15px;
+        margin-left: 230px;
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+
+    p{
+        font-size: 20px;
+        margin-top: 10px;
+    }
+
+}
+
+.modalCadastrar{
+    .fecharEntrar{
+        display: inline-block;
+        width: 30px;
+        height: 30px;
+        line-height: 25px;
+        text-align: center;
+        margin-left: 670px;
+        font-size: 15px;
+        border-radius: 10px;
+        margin-top: 0px;
+    }
+    
+    h2{
+        font-size: 60px;
+        border: none;
+        margin-top: -10px;
+    }
+
+    h3{
+        font-size: 15px;
+        font-family: "Playfair-Display-Regular";
+        width: 250px;
+        height: 30px;
+        border: #12312b 2px solid;
+        text-align: center;
+        line-height: 30px;
+        border-radius: 36px;
+        margin: 0px auto 20px;
+    }
+
+    label{
+        font-size: 20px;
+        display: block;
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+
+    input{
+        margin-left: 50px;
+        width: 680px;
+        height: 30px;
+        border: #12312b 2px solid;
+        border-radius: 15px;
+        text-indent: 12px
+    }
+
+    .confirmCadastro{
+        width: 300px;
+        height: 30px;
+        line-height: 20px;
+        font-size: 15px;
+        margin-left: 230px;
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+
+    p{
+        font-size: 20px;
+        margin-top: 10px;
+    }
+}
