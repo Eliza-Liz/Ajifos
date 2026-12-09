@@ -1,0 +1,74 @@
+input{
+    font-family: "Playfair-Display-Bold";
+    font-size: 25px;
+    color: #12312b;
+    background-color: #ffffff;
+    border: #12312b 3px solid;
+    width: 650px;
+    height: 50px;
+    border-radius: 36px;
+    margin-left: 150px;
+    line-height: 50px;
+    text-align: center;
+}
+
+section h2{
+    font-family: "Playfair-Display-Bold";
+    font-size: 25px;
+    color: #12312b;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.buscaModal{
+    width: 850px;
+    max-width: 90%;
+    height: 450px;
+    max-height: 85vh;
+    overflow-y: auto;
+
+    margin: auto;
+    padding: 30px;
+
+    background-color: #f7e6c4;
+    color: #12312b;
+
+    border: 2px solid #c98f2c;
+    border-radius: 15px;
+}
+
+.buscaModal::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.ajifos{
+    text-align: center;
+    margin-top: -30px;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.pDois{
+    text-align: center;
+    margin-left: 330px;
+    font-size: 18px;
+    width: 200px;
+    height: 30px;
+    border: #12312b 3px solid;
+    border-radius: 36px;
+    line-height: 30px;
+    background-color: #FFFFff;
+}
+
+.fechar-modal {
+    display: block;
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    margin-top: -20px;
+    margin-left: auto;
+    background-color: #12312b;
+    color: #ffffff;
+    border: #12312b 2px solid;
+    cursor: pointer;
+}

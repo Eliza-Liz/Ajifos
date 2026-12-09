@@ -31,7 +31,7 @@ section a, .status-anime, .nota-anime, .episodios-anime, .adicionar-episodio, .n
     background-color: var(--cor-branco);
 }
 
-.fechar-modal, .salvarSubmit {
+.fechar-modal, .salvarSubmit, header a {
     background-color: var(--cor--verde);
 }
 
@@ -39,12 +39,12 @@ section a, .status-anime, .nota-anime, .episodios-anime, .adicionar-episodio, .n
 
 
 
-/* Boder*/
-nav div, nav a, section a, .modal-registro, .inseriEstrela, .descricaoInserir, .pgnInserir, .estudioInserir,.lancamentoData, .modal-atualizacao{
+/* Border*/
+.modal-registro, .inseriEstrela, .descricaoInserir, .pgnInserir, .estudioInserir,.lancamentoData, .modal-atualizacao{
     border: var(--cor-barra) 2px solid;
 }
 
-nav div a, .fechar-modal, .nomeInserir, .selectFine, .card-anime, .status-anime, .nota-anime, .episodios-anime, .adicionar-episodio, .novaAtualizacao{
+nav div a, .fechar-modal, .nomeInserir, .selectFine, .card-anime, .status-anime, .nota-anime, .episodios-anime, .adicionar-episodio, .novaAtualizacao, nav div, nav a, section a, header a{
     border: var(--cor--verde) 2px solid;
 }
 
@@ -57,6 +57,6 @@ nav div a, .fechar-modal, .nomeInserir, .selectFine, .card-anime, .status-anime,
     color: var(--cor--verde);
 }
 
-.fechar-modal {
+.fechar-modal, header a {
     color: var(--cor-branco);
 }
