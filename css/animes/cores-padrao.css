@@ -48,7 +48,7 @@ section a, .status-anime, .nota-anime, .episodios-anime, .adicionar-episodio, .n
     border: var(--cor-barra) 2px solid;
 }
 
-nav div a, .fechar-modal, .nomeInserir, .selectFine, .card-anime, .status-anime, .nota-anime, .episodios-anime, .adicionar-episodio, .novaAtualizacao, nav div, nav a, section a, header a, .adicionar-anime, .buscaBotao{
+nav div a, .fechar-modal, .nomeInserir, .selectFine, .card-anime, .status-anime, .nota-anime, .episodios-anime, .adicionar-episodio, .novaAtualizacao, nav div, nav a, section a, header a, .adicionar-anime, .buscaBotao, header p{
     border: var(--cor--verde) 2px solid;
 }
 

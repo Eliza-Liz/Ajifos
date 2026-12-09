@@ -121,7 +121,7 @@ document.addEventListener("DOMContentLoaded", () => {
             provider: "google",
 
             options: {
-                redirectTo: window.location.origin + "/ajifos/index.html"
+                redirectTo: "https://eliza-liz.github.io/Ajifos/index.html"
             }
 
         });
