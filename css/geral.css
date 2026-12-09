@@ -40,7 +40,8 @@ header p{
     font-size: 14x;
     text-align: left;
     width: 600px;
-    margin: 18px 0px 10px;   
+    margin: 18px 0px 10px;  
+    border: none; 
 }
 
 header h3{
