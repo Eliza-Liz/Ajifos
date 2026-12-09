@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/animes/menu.css">
+    <link rel="stylesheet" href="../css/geral.css">
+    <link rel="stylesheet" href="../css/dialog.css">
     <title>Meus Animes</title>
 </head>
 <body>
@@ -40,7 +42,7 @@
             <a href="#">Em andamento</a>
             <a href="#">Concluído</a>
             <a href="#">Planejado</a>
-            <h2></h2>
+            <h2 class="pontinhos"></h2>
             <div id="listaAnimes"></div>
             <template id="modeloAnime">
 
@@ -101,7 +103,7 @@
         </dialog>
         <dialog id="modalRegistro" class="modal-registro">
             <button type="button" id="fecharRegistro" class="fechar-modal">X</button>
-            <h1>Registrar Hobby</h1>
+            <h2>Registrar Hobby</h2>
             <form id="formAnime">
 
                 <input type="file" id="image" accept="image/*">

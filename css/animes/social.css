@@ -1,60 +1,16 @@
-@font-face {
-    font-family: "Playfair-Display-Bold";
-    src: url(../fontes/PlayfairDisplay-Bold.ttf)
-    format(truetype);
-    font-weight: 700;
-    font-display: swap;
-}
 
-@font-face {
-    font-family: "Inter";
-    src: url(../fontes/Inter_18pt-Regular.ttf)
-    format(truetype);
-    font-weight: 400;
-    font-display: swap;
-}
 
-*{
-    margin: 0;
-    padding: 0;
+:root{
+    --cor-fundo: #f4f1e6;
+    --cor--verde: #12312b;
 }
 
 body{
-    background-color: #f4f1e6;
-    color: #12312b;
+    
 }
 
 header{
     display:flex;
-}
-
-header h2{
-    font-family: "Playfair-Display-Bold";
-    font-size: 24px;  
-    text-align: right;
-    width: 350px;
-    height: 40px;
-    margin: 10px 5px 10px 0px;  
-}
-
-header p{
-    font-family: "Inter";
-    font-size: 14x;
-    text-align: left;
-    width: 600px;
-    margin: 18px 0px 10px;   
-}
-
-header h3{
-    font-family: "Inter";
-    font-size: 14px;
-    text-align:center;
-    height: 30px;
-    width: 100px;
-    border-radius: 36px;
-    border: #12312b 3px solid;
-    line-height: 30px;
-    margin: 10px 5px 10px 0px;
 }
 
 .registro{
@@ -79,39 +35,7 @@ header h3{
   color: #12312b;
 }
 
-#laranja{
-    background-color: #f2c14e;
-}
 
-#verde{
-    background-color: #12312b;
-}
-
-#verde-claro{
-    background-color: #a8e6a3;
-}
-
-#azul-claro{
-    background-color: #8fd8e8;
-}
-
-#vermelho-claro{
-    background-color: #e8837c;
-}
-
-#roxo-claro{
-    background-color: #e0b3f0;
-}
-
-#branco-borda{
-    background-color: white;
-    border: #12312b 2px solid;
-}
-
-#verde-borda{
-    background-color: #12312b;
-    color: #ffffff;
-}
 
 a{
     text-decoration: none;
