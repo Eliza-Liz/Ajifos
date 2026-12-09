@@ -15,4 +15,13 @@
     section h2 ::after{
         width: 1110px;
     }
+
+    .card-anime{
+        width: 910px;
+    }
+
+    .imagem-anime{
+        width: 120px;
+        height: 200px;
+    }
 }
