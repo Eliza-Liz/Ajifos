@@ -4,6 +4,16 @@ dialog{
         margin-top: -30px;
         margin-bottom: 15px;
     }
+
+    p{
+        text-align: center;
+        margin-left: 30px;
+        font-size: 18px;
+    }
+
+    #image {
+        display: none;
+    }
 }
 
 .modal-registro {
@@ -31,16 +41,115 @@ dialog{
 }
 
 .imageInserir{
-        display: block;
-        width: 200px;
-        height: 300px;
-        text-align: center;
-        line-height: 300px;
-        font-size: 100px;
-        background-color: #f4f1e6;
-        margin-left: 180px;
-        cursor: pointer;
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-    }
+    display: block;
+    width: 200px;
+    height: 300px;
+    text-align: center;
+    line-height: 300px;
+    font-size: 100px;
+    margin-left: 180px;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.inserirName{
+    display: block;
+    margin-top: 10px;
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+.nomeInserir{
+    display: block;
+    margin-left: 5px;
+    width: 530px;
+    height: 30px;
+    border-radius: 15px;
+    text-indent: 12px
+}
+
+.mudarStatus{
+    display: block;
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+.selectFine{
+    display: block;
+    margin-left: 5px;
+    border-radius: 15px;
+    height: 30px;
+    width: 535px;
+    text-align: center;
+}
+
+.inserirNota{
+    display: block;
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+.inseriEstrela{
+    display: block;
+    margin-left: 5px;
+    border-radius: 15px;
+    height: 30px;
+    width: 535px;
+    text-align: center;
+}
+
+.inserirDescricao{
+    display: block;
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+.descricaoInserir{
+    display: block;
+    margin-left: 5px;
+    border-radius: 15px;
+    height: 90px;
+    width: 535px;
+    text-indent: 12px
+}
+
+.inserirPgn{
+    display: block;
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+.pgnInserir{
+    display: block;
+    margin-left: 5px;
+    border-radius: 15px;
+    height: 30px;
+    width: 535px;
+    text-indent: 12px
+}
+
+.inserirEstudio{
+    display: block;
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+.estudioInserir{
+    display: block;
+    margin-left: 5px;
+    border-radius: 15px;
+    height: 30px;
+    width: 535px;
+    text-indent: 12px
+}
+
+.lancamentoData{
+    display: block;
+    margin-left: 5px;
+    border-radius: 15px;
+    height: 30px;
+    width: 535px;
+    text-align: center;
+}    

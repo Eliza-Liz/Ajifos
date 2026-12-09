@@ -1,0 +1,106 @@
+.card-anime{
+    display: block;
+    width: 910px;
+    height: 230px;
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.imagem-anime{
+    width: 120px;
+    height: 200px;
+    margin-top: 15px;
+    margin-left: 14px;
+}
+
+.nome-anime{
+    display: block;
+    font-size: 18px;
+    margin-top: -230px;
+    margin-left: 150px;
+}
+
+.status-anime{
+    display: block;
+    font-size: 18px;
+    margin-top: -5px;
+    margin-left: 150px;
+    line-height: 20px;
+    width: 150px;
+    height: 20px; 
+    text-align: center;
+    border-radius: 10px;
+}
+
+.nota-anime{
+    display: block;
+    font-size: 15px;
+    margin-top: -24px;
+    margin-left: 320px;
+    line-height: 20px;
+    width: 150px;
+    height: 20px; 
+    text-align: center;
+    border-radius: 10px;
+}
+
+.episodios-anime{
+    display: block;
+    font-size: 15px;
+    margin-top: -24px;
+    margin-left: 490px;
+    line-height: 20px;
+    width: 170px;
+    height: 20px; 
+    text-align: center;
+    border-radius: 10px;
+}
+
+.descricao-anime{
+    display: block;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-left: 150px;
+    line-height: 1;
+    width: 730px;
+}
+
+.adicionar-episodio{
+    width: 50px;
+    height: 25px;
+    display: block;
+    margin-top: -125px;
+    margin-left: 680px;
+    border-radius: 36px;
+}
+
+.novaAtualizacao{
+    width: 130px;
+    height: 25px;
+    display: block;
+    margin-top: -25px;
+    margin-left: 740px;
+    border-radius: 36px;
+}
+
+.modal-atualizacao{
+    width: 550px;
+    max-width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
+    height: 300px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.modal-atualizacao::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.salvarSubmit{
+    display: block;
+    width: 100px;
+    height: 30px;
+}
