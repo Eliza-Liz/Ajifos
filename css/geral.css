@@ -287,7 +287,7 @@ section a{
         margin-right: 190px;
     }
 
-    .pontinhos::after{
-        width: 1110px;
+    .pontinhos{
+        width: 1900px;
     }
 }
