@@ -105,3 +105,18 @@
     width: 100px;
     height: 30px;
 }
+
+@media(min-width: 1300px){
+
+    .card-anime{
+        width: 1120px;
+    }
+
+    .descricao-anime{
+        width: 950px;
+    }
+
+    .adicionar-episodio{
+        margin-top: -108px;
+    }
+}

@@ -273,3 +273,21 @@ section a{
     color: #ffffff;
 }
 
+@media(min-width: 1300px){
+
+    header p{
+        width: 800px;
+    }
+
+    section{
+        width: 1150px;
+    }
+
+    section h1{
+        margin-right: 190px;
+    }
+
+    .pontinhos::after{
+        width: 1110px;
+    }
+}
