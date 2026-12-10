@@ -19,32 +19,15 @@
     @import url(animes/card-menu.css);
 
     .card-anime{
-        width: 1270px;
+        width: 1120px;
         height: 330px;
     }
 
-    .imagem-anime{
-        width: 200px;
-        height: 300px;
-    }
-
-    .status-anime{
-        width: 250px;
-    }
-
-    .nota-anime{
-        width: 250px;
-    }
-
-    .episodios-anime{
-        width: 200px;
-    }
-
     .descricao-anime{
-        width: 730px;
+        width: 950px;
     }
 
-    .novaAtualizacao{
-        width: 170px;
+    .adicionar-episodio{
+        margin-top: -108px;
     }
 }

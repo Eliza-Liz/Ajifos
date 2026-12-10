@@ -59,7 +59,7 @@ nav div a, .fechar-modal, .nomeInserir, .selectFine, .card-anime, .status-anime,
 
 
 /* Color*/
-.barra, nav h2, nav div a, nav a, section h3, section h1, section a,.modal-registro, .modal-atualizacao{
+.barra, nav h2, nav div a, nav a, section h3, section h1, section a,.modal-registro, .modal-atualizacao, .nome-anime{
     color: var(--cor--verde);
 }
 
