@@ -49,21 +49,38 @@ async function carregarMinhaColecao() {
 
     lista.innerHTML = "";
 
+    function identificarStatus(registro) {
+    const assistidos = registro.episodios_assistidos ?? 0;
+    const total = registro.anime.episodios;
+
+        if (assistidos === 0) {
+            return "planejado";
+        }
+
+        if (total !== null && assistidos >= total) {
+            return "concluido";
+        }
+
+    return "emAndamento";
+    }
+
+    // Identifica a aba selecionada
     const parametros = new URLSearchParams(window.location.search);
     const statusFiltro = parametros.get("status");
+
+    // Filtra os animes
     const animesFiltrados = statusFiltro
-        ? colecao.filter(registro => registro.status === statusFiltro)
+        ? colecao.filter(registro =>
+            identificarStatus(registro) === statusFiltro
+        )
         : colecao;
 
     if (animesFiltrados.length === 0) {
-        lista.textContent = statusFiltro
-            ? "Nenhum anime encontrado nesta categoria."
-            : "Você ainda não adicionou nenhum anime.";
-
+        lista.textContent = "Nenhum anime encontrado nesta categoria.";
         return;
     }
 
-    animesFiltrados.forEach((registro) => {
+    animesFiltrado.forEach((registro) => {
         const anime = registro.anime;
 
         if (!anime) return;
