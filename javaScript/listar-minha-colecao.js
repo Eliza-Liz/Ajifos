@@ -27,7 +27,6 @@ async function carregarMinhaColecao() {
             id,
             status,
             episodios_assistidos,
-            estrelas,
             favorito,
             anime:Animes (
                 id,
