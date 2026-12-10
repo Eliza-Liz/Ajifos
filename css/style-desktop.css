@@ -15,8 +15,4 @@
     section h2 ::after{
         width: 1110px;
     }
-
-    @import url(animes/card-menu.css);
-    @import url(animes/card-busca.css);
-    @import url(geral.css);
 }
