@@ -15,4 +15,6 @@
     section h2 ::after{
         width: 1110px;
     }
+
+    @import url(animes/card-menu.css);
 }
