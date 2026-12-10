@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/animes/card-busca.css">
+    <link rel="stylesheet" href="../css/geral.css">
+    <link rel="stylesheet" href="../css/dialog.css">
+    <link rel="stylesheet" href="../css/style-mobile.css">
+    <link rel="stylesheet" href="../css/animes/cores-padrao.css">
+    <title>Busca</title>
+</head>
+<body>
+    <main>
+        <header>
+            <h2>AJIFOS</h2>
+            <p>Registre seus Hobbies.</p>
+            <a href="../loggin.html">Entrar</a>
+            <h3 id="laranja" class="simbolo">Animes</h3>
+            <button type="button" id="abrirRegistro" class="registro">+ Novo Registro</button>
+        </header>
+        <button id="bnt-escondido" class="bnt-abrir" onclick="abrirBarra()">☰ Menu</button>
+        <nav class="barra" id="barra">
+            <h2>AJIFOS</h2>
+            <p>Regriste seus Hobbies.</p>
+            <div>
+                <h3> FICHÁRIO ATIVO:</h3>
+                <a href="menu-anime.html" class="simbolo" id="laranja">Animes</a>
+                <a href="../jogos/menu.html" class="simbolo" id="azul-claro">Jogos</a>
+                <a href="../series/menu.html" class="simbolo" id="verde-claro">Series</a>
+                <a href="../filmes/menu.html" class="simbolo" id="vermelho-claro">Filmes</a>
+                <a href="../livros/menu.html" class="simbolo" id="roxo-claro">Livros</a>
+            </div>
+            <a href="../index.html">Menu</a>   
+            <a href="busca.html" id="branco-borda">Buscar</a> 
+            <a href="menu-anime.html">Meus animes</a>
+            <a href="social.html">Social</a>
+            <a href="proximos-animes.html">Proximos Lançamentos</a>
+            <a href="configuracoes.html">Configurações</a>
+        </nav>
+        <section>
+            <h1>Fantasia</h1>
+            <div id="listaAnimes"></div>
+            <template id="modeloAnime">
+
+                <article class="card-anime">
+
+                    <img class="imagem-anime" src="" alt="">
+
+                    <h3 class="nome-anime"></h3>
+
+                    <p class="status-anime"></p>
+
+                    <p class="nota-anime"></p>
+
+                    <p class="episodios-anime"></p>
+
+                    <p class="descricao-anime"></p>
+
+                    <button type="button" class="adicionar-episodio">+</button>
+                    <button type="button" class="novaAtualizacao">Nova Atualização</button>
+                </article>
+            </template>
+        </section>
+        <dialog id="modalRegistro" class="modal-registro">
+            <button type="button" id="fecharRegistro" class="fechar-modal">X</button>
+            <h1>Registrar Hobby</h1>
+            <form id="formAnime">
+
+                <input type="file" id="image" accept="image/*">
+                <label for="image" class="imageInserir">+</label>
+                <p>Insira uma imagem</p>
+
+                <label for="nome" class="inserirName">Nome:</label>
+                <input type="text" id="nome"  class="nomeInserir">
+
+                <label for="status"class="mudarStatus" >Status:</label>
+                <select id="status" class="selectFine">
+                    <option value="emAndamento">Em andamento</option>
+                    <option value="concluido">Concluído</option>
+                    <option value="planejado">Planejado</option>
+                </select>
+
+                <label for="nota"class="inserirNota">Nota (1 a 5 estrelas):</label>
+                <select id="nota" class="inseriEstrela">
+                    <option value="5">★★★★★ 5</option>
+                    <option value="4">★★★★☆ 4</option>
+                    <option value="3">★★★☆☆ 3</option>
+                    <option value="2">★★☆☆☆ 2</option>
+                    <option value="1">★☆☆☆☆ 1</option>
+                </select>
+
+                <label for="descricao" class="inserirDescricao">Descrição:</label>
+                <input type="text" id="descricao" class="descricaoInserir">
+
+                <label for="number" class="inserirPgn">Número de capítulos:</label>
+                <input type="number" id="number" class="pgnInserir">
+
+                <label for="estudio" class="inserirEstudio">Estudio:</label>
+                <input type="text" id="estudio" class="estudioInserir">
+
+                <label for="ano" class="dataDeLancamento">Data de lançamento:</label>
+                <input type="date" id="ano" class="lancamentoData">
+
+                <button type="submit" class="registro">Cadastrar</button>
+            </form>
+        </dialog>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="../javaScript/supabase.js"></script>
+
+    <script src="../javaScript/menu.js"></script>
+
+    <script src="../javaScript/registro.js"></script>
+
+    <script src="../javaScript/listar-animes.js"></script>
+</body>
+</html>

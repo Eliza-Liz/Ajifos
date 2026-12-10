@@ -19,7 +19,8 @@ async function carregarMinhaColecao() {
         lista.textContent = " Entre na sua conta para visualizar sua coleção.";
         return;
     }
-
+    
+    
     // Buscar os animes da coleção do usuário
     const { data: colecao, error } = await supabaseColecao
         .from("MinhaColecaoAnimes")
@@ -49,19 +50,20 @@ async function carregarMinhaColecao() {
 
     lista.innerHTML = "";
 
+    
+
     function identificarStatus(registro) {
-    const assistidos = registro.episodios_assistidos ?? 0;
-    const total = registro.anime.episodios;
+        const assistidos = registro.episodios_assistidos ?? 0;
+        const total = registro.anime.episodios;
 
-        if (assistidos === 0) {
-            return "planejado";
-        }
+            if (assistidos === 0) {
+                return "planejado";
+            }
 
-        if (total !== null && assistidos >= total) {
-            return "concluido";
-        }
-
-    return "emAndamento";
+            if (total !== null && assistidos >= total) {
+                return "concluido";
+            }
+        return "emAndamento";
     }
 
     // Identifica a aba selecionada
