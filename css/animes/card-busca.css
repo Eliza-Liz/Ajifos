@@ -155,3 +155,18 @@ section h2{
     margin-top: -57px;
     margin-left: 810px;
 }
+
+@media(min-width: 1300px){
+
+    input{
+        margin-left: 250px;
+    }
+
+    .buscaBotao{
+        margin-left: 920;
+    }
+
+    #vermelho-categoria{
+        margin-left: 180px;
+    }
+}
