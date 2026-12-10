@@ -83,19 +83,14 @@
                     <option value="Concluído">Concluído</option>
                 </select>
 
-                <label for="progresso">Progresso:</label>
-                <input
-                    type="number"
-                    id="progresso"
-                    min="0"
-                    placeholder="Episódios assistidos"
-                >
+                <label for="progresso" class="pregressoEscolha">Progresso:</label>
+                <input type="number" id="progresso" min="0" placeholder="Episódios assistidos" class="escolhaProgresso">
 
-                <label for="dataInicio">Data de início:</label>
-                <input type="date" id="dataInicio">
+                <label for="dataInicio" class="dataEscolha">Data de início:</label>
+                <input type="date" id="dataInicio" class="escolhaData">
 
-                <label for="dataTermino">Data de término:</label>
-                <input type="date" id="dataTermino">
+                <label for="dataTermino" class="terminoDataEscolha">Data de término:</label>
+                <input type="date" id="dataTermino" class="dataTerminoEscolha">
 
                 <button type="submit" class="salvarSubmit">Salvar atualização</button>
 
