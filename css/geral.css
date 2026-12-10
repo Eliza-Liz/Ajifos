@@ -186,8 +186,23 @@ section a{
     width: 130px;
     height: 35px;
     border-radius: 36px;
-    line-height: 35px;
+    line-height: 40px;
     margin: 10px 0px 10px 5px;
+}
+
+.registroCadastro{
+    display: block;
+    font-family: "Inter";
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #12312b;
+    border: #12312b 2px solid;
+    text-align: center;
+    width: 130px;
+    height: 35px;
+    border-radius: 36px;
+    line-height: 35px;
+    margin: 10px 0px 10px 150px;
 }
 
 .simbolo::before{
