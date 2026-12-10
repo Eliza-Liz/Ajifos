@@ -156,6 +156,24 @@ section h2{
     margin-left: 810px;
 }
 
+#vermelho-categoria{
+    background: #9E3456;
+    color: #FFFFff;
+    font-family: "Playfair-Display-Bold";
+    font-size: 30px;
+    text-align:center;
+    display: inline-block;
+    width: 300px;
+    height: 60px;
+    line-height: 60px;
+    border: #12312b 3px solid;
+    border-radius: 36px;
+    margin-right: 15px;
+    margin-left: 110px;
+    margin-top: 30px;
+
+}
+
 @media(min-width: 1300px){
 
     input{
@@ -163,7 +181,7 @@ section h2{
     }
 
     .buscaBotao{
-        margin-left: 920;
+        margin-left: 920px;
     }
 
     #vermelho-categoria{
