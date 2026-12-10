@@ -49,12 +49,21 @@ async function carregarMinhaColecao() {
 
     lista.innerHTML = "";
 
-    if (!colecao || colecao.length === 0) {
-        lista.textContent = "Você ainda não adicionou nenhum anime.";
+    const parametros = new URLSearchParams(window.location.search);
+    const statusFiltro = parametros.get("status");
+    const animesFiltrados = statusFiltro
+        ? colecao.filter(registro => registro.status === statusFiltro)
+        : colecao;
+
+    if (animesFiltrados.length === 0) {
+        lista.textContent = statusFiltro
+            ? "Nenhum anime encontrado nesta categoria."
+            : "Você ainda não adicionou nenhum anime.";
+
         return;
     }
 
-    colecao.forEach((registro) => {
+    animesFiltrados.forEach((registro) => {
         const anime = registro.anime;
 
         if (!anime) return;
