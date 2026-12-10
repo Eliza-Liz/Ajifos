@@ -175,6 +175,10 @@ section a{
 
 /* Personalização via classes */
 
+.center{
+    text-align: center;
+}
+
 .registro{
     display: block;
     font-family: "Inter";
@@ -271,6 +275,24 @@ section a{
 #verde-borda{
     background-color: #12312b;
     color: #ffffff;
+}
+
+#vermelho-categoria{
+    background: #9E3456;
+    color: #FFFFff;
+    font-family: "Playfair-Display-Bold";
+    font-size: 30px;
+    text-align:center;
+    display: inline-block;
+    width: 300px;
+    height: 60px;
+    line-height: 60px;
+    border: #12312b 3px solid;
+    border-radius: 36px;
+    margin-right: 15px;
+    margin-left: 110px;
+    margin-top: 30px;
+
 }
 
 @media(min-width: 1300px){
