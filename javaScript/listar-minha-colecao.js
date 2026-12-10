@@ -16,7 +16,7 @@ async function carregarMinhaColecao() {
     }
 
     if (!session) {
-        lista.textContent = "Entre na sua conta para visualizar sua coleção.";
+        lista.textContent = " Entre na sua conta para visualizar sua coleção.";
         return;
     }
 
